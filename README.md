@@ -12,7 +12,7 @@ Megamall compare, and which categories dominate each mall?
    - `scrape_sunway_pyramid.py` pages through the Sunway Pyramid public JSON API.
    - `scrape_mid_valley.py` parses the Mid Valley Megamall HTML directory.
    The scripts write 2,132 raw rows to `data/raw/shops.csv`.
-2. **Clean** the data in `Assignment Code.ipynb`:
+2. **Clean** the data in the analysis notebook:
    - normalise shop names and merge categories for the same shop across malls;
    - fill 12 missing Sunway Pyramid categories from the shop type;
    - map naming variants to nine standard categories with
@@ -30,10 +30,10 @@ pip install -r requirements.txt
 python src/scrape_ioi_city_mall.py
 python src/scrape_sunway_pyramid.py
 python src/scrape_mid_valley.py
-jupyter nbconvert --to notebook --execute --inplace "Assignment Code.ipynb"
+jupyter nbconvert --to notebook --execute --inplace *.ipynb
 ```
 
-`Assignment Code.py` is the script export of the executed notebook.
+The `.py` file is the script export of the executed notebook.
 
 ## Key findings
 
