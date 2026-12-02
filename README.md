@@ -3,6 +3,13 @@
 A comparison of the retail tenant mix at IOI City Mall, Sunway Pyramid and
 Mid Valley Megamall.
 
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Requests](https://img.shields.io/badge/Requests-HTTP-2C5BB4?style=flat-square)](https://requests.readthedocs.io/)
+[![Beautiful Soup](https://img.shields.io/badge/Beautiful%20Soup%204-HTML%20parsing-43B02A?style=flat-square)](https://www.crummy.com/software/BeautifulSoup/)
+[![pandas](https://img.shields.io/badge/pandas-data%20analysis-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-visualisation-11557C?style=flat-square&logo=matplotlib&logoColor=white)](https://matplotlib.org/)
+[![Seaborn](https://img.shields.io/badge/Seaborn-statistical%20charts-4C72B0?style=flat-square)](https://seaborn.pydata.org/)
+
 ## Research question
 
 How does the retail tenant mix of the three malls compare, and which categories
